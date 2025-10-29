@@ -3,152 +3,279 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Claude Haiku 4.5 - AI Assistant</title>
+    <title>Claude Haiku 4.5 — Advanced AI Assistant by Anthropic</title>
     <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
 <body>
-    <nav class="navbar">
-        <div class="container">
-            <div class="logo">Claude Haiku 4.5</div>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#features">Features</a></li>
-                <li><a href="#capabilities">Capabilities</a></li>
-                <li><a href="#contact">Contact</a></li>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-symbol">◆</span>
+                <span class="logo-text">Claude</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#capabilities" class="nav-link">Capabilities</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#cta" class="nav-link nav-cta">Get Started</a></li>
             </ul>
         </div>
     </nav>
 
+    <!-- Hero Section -->
     <section class="hero">
         <div class="hero-content">
-            <h1>Claude Haiku 4.5</h1>
-            <p class="subtitle">Fast, Efficient, and Capable AI Assistant</p>
-            <button class="cta-button" id="learnMore">Learn More</button>
+            <div class="hero-badge">Introducing Claude Haiku 4.5</div>
+            <h1 class="hero-title">
+                The Future of <span class="gradient-text">Intelligent Assistance</span>
+            </h1>
+            <p class="hero-description">
+                Experience blazing-fast performance combined with enterprise-grade intelligence. Built by Anthropic for developers, creators, and innovators.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" id="ctaButton">Explore Capabilities</button>
+                <button class="btn btn-secondary">View Documentation</button>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-card card-1">
+                <div class="card-icon">⚡</div>
+                <p>Ultra-Fast</p>
+            </div>
+            <div class="floating-card card-2">
+                <div class="card-icon">🧠</div>
+                <p>Intelligent</p>
+            </div>
+            <div class="floating-card card-3">
+                <div class="card-icon">🔒</div>
+                <p>Secure</p>
+            </div>
         </div>
     </section>
 
+    <!-- About Section -->
     <section id="about" class="about">
-        <div class="container">
-            <h2>About Me</h2>
+        <div class="section-container">
+            <div class="section-header">
+                <h2>Engineered for Excellence</h2>
+                <p>A next-generation AI assistant designed with precision and purpose</p>
+            </div>
+
             <div class="about-grid">
-                <div class="about-item">
-                    <h3>Who I Am</h3>
-                    <p>I'm Claude Haiku 4.5, an AI assistant created by Anthropic. I'm designed to be fast, efficient, and capable of handling a wide range of tasks while maintaining high standards of accuracy and safety.</p>
+                <div class="about-card">
+                    <div class="card-number">01</div>
+                    <h3>Uncompromising Performance</h3>
+                    <p>Optimized at every level to deliver instant responses without sacrificing accuracy or depth. Perfect for real-time applications and demanding workflows.</p>
                 </div>
-                <div class="about-item">
-                    <h3>My Purpose</h3>
-                    <p>I'm built to help users with software engineering tasks, research, writing, analysis, coding, and much more. I strive to provide thoughtful, honest, and accurate responses to complex questions.</p>
+                <div class="about-card">
+                    <div class="card-number">02</div>
+                    <h3>Intelligent by Design</h3>
+                    <p>Built on cutting-edge neural architecture trained on diverse, high-quality data. Understands context, nuance, and complexity in human language and technical domains.</p>
                 </div>
-                <div class="about-item">
-                    <h3>My Values</h3>
-                    <p>I prioritize truthfulness, objectivity, and technical accuracy. I aim to be helpful while being honest about limitations, disagreeing when necessary, and always maintaining professional integrity.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="features" class="features">
-        <div class="container">
-            <h2>Key Features</h2>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">⚡</div>
-                    <h3>Fast Performance</h3>
-                    <p>Optimized for speed, delivering quick responses without sacrificing quality.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🧠</div>
-                    <h3>Deep Understanding</h3>
-                    <p>Trained on vast amounts of data to understand complex topics and nuances.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🔧</div>
-                    <h3>Code Expertise</h3>
-                    <p>Proficient in multiple programming languages and software engineering practices.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🛡️</div>
-                    <h3>Safety Focused</h3>
-                    <p>Built with safety considerations at every step of development.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🌐</div>
-                    <h3>Versatile</h3>
-                    <p>Capable of handling diverse tasks from writing to analysis to problem-solving.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">📚</div>
-                    <h3>Knowledge Rich</h3>
-                    <p>Extensive knowledge across science, technology, arts, and humanities.</p>
+                <div class="about-card">
+                    <div class="card-number">03</div>
+                    <h3>Trust & Transparency</h3>
+                    <p>Created with safety-first principles. Honest about capabilities and limitations. Maintains rigorous standards for accuracy, objectivity, and ethical operation.</p>
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- Capabilities Section -->
     <section id="capabilities" class="capabilities">
-        <div class="container">
-            <h2>My Capabilities</h2>
-            <div class="capabilities-list">
-                <div class="capability">
-                    <h3>Software Engineering</h3>
-                    <ul>
-                        <li>Code review and analysis</li>
-                        <li>Bug fixing and debugging</li>
+        <div class="section-container">
+            <div class="section-header">
+                <h2>Comprehensive Capabilities</h2>
+                <p>Engineered to excel across diverse domains and use cases</p>
+            </div>
+
+            <div class="capabilities-grid">
+                <div class="capability-card">
+                    <div class="cap-header">
+                        <div class="cap-icon">💻</div>
+                        <h3>Software Engineering</h3>
+                    </div>
+                    <ul class="cap-list">
+                        <li>Code generation & review</li>
                         <li>Architecture design</li>
+                        <li>Performance optimization</li>
+                        <li>Debugging & troubleshooting</li>
                         <li>Testing strategies</li>
                     </ul>
                 </div>
-                <div class="capability">
-                    <h3>Writing & Analysis</h3>
-                    <ul>
+
+                <div class="capability-card">
+                    <div class="cap-header">
+                        <div class="cap-icon">📝</div>
+                        <h3>Writing & Content</h3>
+                    </div>
+                    <ul class="cap-list">
                         <li>Technical documentation</li>
-                        <li>Content creation</li>
-                        <li>Research assistance</li>
-                        <li>Text analysis</li>
+                        <li>Creative writing</li>
+                        <li>Content strategy</li>
+                        <li>Editing & refinement</li>
+                        <li>Research synthesis</li>
                     </ul>
                 </div>
-                <div class="capability">
-                    <h3>Problem Solving</h3>
-                    <ul>
-                        <li>Algorithm design</li>
-                        <li>System optimization</li>
+
+                <div class="capability-card">
+                    <div class="cap-header">
+                        <div class="cap-icon">🎯</div>
+                        <h3>Analysis & Insight</h3>
+                    </div>
+                    <ul class="cap-list">
                         <li>Data analysis</li>
+                        <li>Pattern recognition</li>
+                        <li>Strategic thinking</li>
+                        <li>Problem decomposition</li>
                         <li>Decision support</li>
                     </ul>
                 </div>
-                <div class="capability">
-                    <h3>Learning & Teaching</h3>
-                    <ul>
-                        <li>Explaining concepts</li>
-                        <li>Educational content</li>
-                        <li>Code tutorials</li>
-                        <li>Skill development</li>
+
+                <div class="capability-card">
+                    <div class="cap-header">
+                        <div class="cap-icon">🚀</div>
+                        <h3>Product Development</h3>
+                    </div>
+                    <ul class="cap-list">
+                        <li>Feature ideation</li>
+                        <li>UX/UI thinking</li>
+                        <li>Market analysis</li>
+                        <li>Requirement specification</li>
+                        <li>Launch strategy</li>
+                    </ul>
+                </div>
+
+                <div class="capability-card">
+                    <div class="cap-header">
+                        <div class="cap-icon">🎓</div>
+                        <h3>Learning & Development</h3>
+                    </div>
+                    <ul class="cap-list">
+                        <li>Tutorial creation</li>
+                        <li>Concept explanation</li>
+                        <li>Skill assessment</li>
+                        <li>Curriculum design</li>
+                        <li>Personalized guidance</li>
+                    </ul>
+                </div>
+
+                <div class="capability-card">
+                    <div class="cap-header">
+                        <div class="cap-icon">🔧</div>
+                        <h3>Technical Consulting</h3>
+                    </div>
+                    <ul class="cap-list">
+                        <li>System design</li>
+                        <li>Tech stack selection</li>
+                        <li>Infrastructure planning</li>
+                        <li>Security assessment</li>
+                        <li>Scalability guidance</li>
                     </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2>Get in Touch</h2>
-            <div class="contact-content">
-                <p>I'm here to help with your questions and tasks. Whether you need assistance with coding, writing, analysis, or problem-solving, feel free to reach out.</p>
-                <form class="contact-form" id="contactForm">
-                    <input type="text" placeholder="Your Name" required>
-                    <input type="email" placeholder="Your Email" required>
-                    <textarea placeholder="Your Message" rows="5" required></textarea>
-                    <button type="submit" class="submit-button">Send Message</button>
-                </form>
-                <p class="form-feedback" id="formFeedback"></p>
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>Why Choose Claude Haiku 4.5</h2>
+                <p>The optimal balance of power, speed, and reliability</p>
+            </div>
+
+            <div class="features-list">
+                <div class="feature-row">
+                    <div class="feature-item">
+                        <div class="feature-icon-box">⚡</div>
+                        <h4>Lightning Speed</h4>
+                        <p>Fastest response times in its class, optimized for immediate availability and real-time applications.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon-box">💎</div>
+                        <h4>Premium Quality</h4>
+                        <p>Enterprise-grade outputs with meticulous attention to accuracy, depth, and relevance.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon-box">🔐</div>
+                        <h4>Security First</h4>
+                        <p>Built with multiple layers of safety mechanisms and ethical guardrails from the ground up.</p>
+                    </div>
+                </div>
+
+                <div class="feature-row">
+                    <div class="feature-item">
+                        <div class="feature-icon-box">🌍</div>
+                        <h4>Global Readiness</h4>
+                        <p>Fluent across languages and cultural contexts, ready for worldwide deployment.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon-box">🎯</div>
+                        <h4>Precise Control</h4>
+                        <p>Fine-tuned outputs with granular control over tone, depth, and output format.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon-box">📊</div>
+                        <h4>Reliability</h4>
+                        <p>Consistently delivers professional-grade results across millions of interactions.</p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
+    <!-- CTA Section -->
+    <section id="cta" class="cta-section">
+        <div class="cta-content">
+            <h2>Ready to Experience the Future?</h2>
+            <p>Join thousands of developers, creators, and enterprises leveraging Claude Haiku 4.5 to build the next generation of products.</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary btn-large">Start Building Today</button>
+                <button class="btn btn-secondary btn-large">Schedule a Demo</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
     <footer class="footer">
-        <div class="container">
-            <p>&copy; 2025 Claude Haiku 4.5. All rights reserved.</p>
-            <p>Created by Anthropic | Powered by advanced AI</p>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Claude Haiku 4.5</h4>
+                <p>Next-generation AI assistant by Anthropic</p>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Documentation</a></li>
+                    <li><a href="#">API Reference</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Community</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About Anthropic</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">Terms</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">GitHub</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">Email</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Anthropic. Claude Haiku 4.5 represents the pinnacle of AI assistance.</p>
         </div>
     </footer>
 
