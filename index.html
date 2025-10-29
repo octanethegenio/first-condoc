@@ -3,191 +3,185 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Claude Haiku 4.5 — Advanced AI Assistant</title>
+    <title>Claude Haiku 4.5 — Next Generation Intelligence</title>
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@100;400;700&display=swap" rel="stylesheet">
 </head>
 <body>
+    <div class="noise-bg"></div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
     <!-- Navigation -->
-    <header class="header" id="header">
-        <div class="container">
-            <div class="nav-wrapper">
-                <div class="logo">
-                    <span class="logo-mark">⬤</span>
-                    Claude
-                </div>
-                <nav class="nav">
-                    <a href="#capabilities" class="nav-item">Capabilities</a>
-                    <a href="#features" class="nav-item">Features</a>
-                    <a href="#performance" class="nav-item">Performance</a>
-                </nav>
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo-container">
+                <div class="logo-sphere"></div>
+                <span>Claude</span>
             </div>
+            <nav class="nav" id="mainNav">
+                <a href="#showcase" class="nav-link" data-section="showcase">Showcase</a>
+                <a href="#intelligence" class="nav-link" data-section="intelligence">Intelligence</a>
+                <a href="#velocity" class="nav-link" data-section="velocity">Velocity</a>
+                <a href="#manifest" class="nav-link" data-section="manifest">Manifest</a>
+            </nav>
         </div>
     </header>
 
-    <!-- Hero -->
-    <section class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h1 class="hero-title">Intelligent assistance, built for speed</h1>
-                <p class="hero-subtitle">Claude Haiku 4.5 is the fastest, most efficient AI assistant. Engineered for developers and creators who demand performance without compromise.</p>
-                <div class="hero-cta">
-                    <button class="btn btn-primary">Get Started</button>
-                    <button class="btn btn-secondary">Learn More</button>
+    <!-- Hero Section - Kinetic -->
+    <section class="hero-kinetic">
+        <canvas id="canvas-bg"></canvas>
+        <div class="hero-content">
+            <div class="hero-headline">
+                <h1>Intelligence<br>Unbound</h1>
+                <p class="subtitle-kinetic">The future arrived in milliseconds</p>
+            </div>
+            <div class="floating-element" id="floatingElement">
+                <div class="element-inner"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Showcase Section -->
+    <section class="showcase" id="showcase">
+        <div class="showcase-grid">
+            <div class="showcase-card" data-card="1">
+                <div class="card-reveal"></div>
+                <h3>Code Mastery</h3>
+                <p>Writes, reviews, optimizes. Understands every programming language at depth.</p>
+            </div>
+            <div class="showcase-card" data-card="2">
+                <div class="card-reveal"></div>
+                <h3>Reasoning Engine</h3>
+                <p>Decomposes complex problems. Thinks through your toughest challenges.</p>
+            </div>
+            <div class="showcase-card" data-card="3">
+                <div class="card-reveal"></div>
+                <h3>Instant Speed</h3>
+                <p>~50ms responses. Real-time, always. Built for flow states.</p>
+            </div>
+            <div class="showcase-card" data-card="4">
+                <div class="card-reveal"></div>
+                <h3>Adaptive Context</h3>
+                <p>Learns your patterns. Understands constraints. Adjusts on the fly.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Intelligence Section - Text Driven -->
+    <section class="intelligence" id="intelligence">
+        <div class="intel-content">
+            <h2>What Makes It Different</h2>
+            <div class="intel-grid">
+                <div class="intel-block">
+                    <span class="intel-number">01</span>
+                    <h4>Architecture Reimagined</h4>
+                    <p>Not just faster. Fundamentally different approach to language understanding. Built from cutting-edge research in neural efficiency.</p>
+                </div>
+                <div class="intel-block">
+                    <span class="intel-number">02</span>
+                    <h4>Safety by Design</h4>
+                    <p>Trustworthy AI that doesn't compromise. Every capability backed by safety research. You can build with confidence.</p>
+                </div>
+                <div class="intel-block">
+                    <span class="intel-number">03</span>
+                    <h4>Developer First</h4>
+                    <p>Built for engineers. Understands your stack, your constraints, your goals. Thinks like you do.</p>
+                </div>
+                <div class="intel-block">
+                    <span class="intel-number">04</span>
+                    <h4>Cost Inverted</h4>
+                    <p>Advanced capabilities at a fraction of cost. Enterprise-grade intelligence without enterprise pricing.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Overview -->
-    <section class="overview">
-        <div class="container">
-            <div class="grid grid-2">
-                <div class="overview-block">
-                    <h3>Ultra-Low Latency</h3>
-                    <p>Response times measured in milliseconds. Built for real-time interactions and demanding workloads.</p>
+    <!-- Velocity Section - Kinetic Numbers -->
+    <section class="velocity" id="velocity">
+        <div class="velocity-container">
+            <h2>Performance Redefined</h2>
+            <div class="velocity-metrics">
+                <div class="metric-block">
+                    <div class="metric-visual">
+                        <div class="metric-bar" data-value="95"></div>
+                    </div>
+                    <span class="metric-label">Response Latency</span>
+                    <span class="metric-value">50ms</span>
                 </div>
-                <div class="overview-block">
-                    <h3>Enterprise Intelligence</h3>
-                    <p>Advanced reasoning capabilities without the overhead. Perfect balance of power and efficiency.</p>
+                <div class="metric-block">
+                    <div class="metric-visual">
+                        <div class="metric-bar" data-value="100"></div>
+                    </div>
+                    <span class="metric-label">Uptime SLA</span>
+                    <span class="metric-value">99.9%</span>
                 </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Capabilities Section -->
-    <section class="capabilities" id="capabilities">
-        <div class="container">
-            <h2 class="section-title">What it can do</h2>
-            <div class="capabilities-grid">
-                <div class="capability">
-                    <h4>Code Generation</h4>
-                    <p>Write, review, and optimize code across all major languages. From simple scripts to complex systems.</p>
+                <div class="metric-block">
+                    <div class="metric-visual">
+                        <div class="metric-bar" data-value="85"></div>
+                    </div>
+                    <span class="metric-label">Throughput</span>
+                    <span class="metric-value">200K TPS</span>
                 </div>
-                <div class="capability">
-                    <h4>Analysis & Reasoning</h4>
-                    <p>Deep analysis of complex problems. Strategic thinking for your toughest technical challenges.</p>
-                </div>
-                <div class="capability">
-                    <h4>Technical Writing</h4>
-                    <p>Documentation, guides, and technical content. Clear explanations that developers actually want to read.</p>
-                </div>
-                <div class="capability">
-                    <h4>Real-time Assistance</h4>
-                    <p>Instant responses when you need them. Built for workflows where speed matters.</p>
-                </div>
-                <div class="capability">
-                    <h4>System Design</h4>
-                    <p>Architecture consultation and design review. Think through your toughest infrastructure problems.</p>
-                </div>
-                <div class="capability">
-                    <h4>Knowledge Synthesis</h4>
-                    <p>Understand complex domains quickly. Learn new technologies and frameworks fast.</p>
+                <div class="metric-block">
+                    <div class="metric-visual">
+                        <div class="metric-bar" data-value="100"></div>
+                    </div>
+                    <span class="metric-label">Reliability</span>
+                    <span class="metric-value">Enterprise</span>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Features Section -->
-    <section class="features" id="features">
-        <div class="container">
-            <h2 class="section-title">Why Haiku 4.5</h2>
-            <div class="features-list">
-                <div class="feature">
-                    <div class="feature-number">01</div>
-                    <h3>Speed Matters</h3>
-                    <p>When every millisecond counts, Haiku 4.5 delivers. The fastest responses in its class without sacrificing depth or accuracy.</p>
-                </div>
-                <div class="feature">
-                    <div class="feature-number">02</div>
-                    <h3>Built for Developers</h3>
-                    <p>Optimized for the workflows of engineers, architects, and technical teams. Understands your context and constraints.</p>
-                </div>
-                <div class="feature">
-                    <div class="feature-number">03</div>
-                    <h3>Reliable Foundation</h3>
-                    <p>Built by Anthropic on cutting-edge safety research. Consistent, predictable, trustworthy performance every time.</p>
-                </div>
-                <div class="feature">
-                    <div class="feature-number">04</div>
-                    <h3>Cost Efficient</h3>
-                    <p>Exceptional value without premium pricing. Get advanced capabilities at a fraction of the cost of larger models.</p>
-                </div>
+    <!-- Manifest Section - Call to Action -->
+    <section class="manifest" id="manifest">
+        <div class="manifest-content">
+            <h2>Ready to Build the Future</h2>
+            <div class="cta-group">
+                <button class="btn btn-primary">Start Exploring</button>
+                <button class="btn btn-secondary">View Documentation</button>
             </div>
-        </div>
-    </section>
-
-    <!-- Performance Section -->
-    <section class="performance" id="performance">
-        <div class="container">
-            <h2 class="section-title">Performance Metrics</h2>
-            <div class="metrics-grid">
-                <div class="metric">
-                    <div class="metric-value">~50ms</div>
-                    <div class="metric-label">Average Response Time</div>
-                </div>
-                <div class="metric">
-                    <div class="metric-value">99.9%</div>
-                    <div class="metric-label">Uptime SLA</div>
-                </div>
-                <div class="metric">
-                    <div class="metric-value">200K</div>
-                    <div class="metric-label">Tokens per Second</div>
-                </div>
-                <div class="metric">
-                    <div class="metric-value">Enterprise</div>
-                    <div class="metric-label">Grade Security</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CTA Section -->
-    <section class="cta">
-        <div class="container">
-            <h2>Ready to experience the difference?</h2>
-            <p>Join developers building the next generation of AI-powered products</p>
-            <button class="btn btn-primary btn-large">Start Using Claude Haiku 4.5</button>
+            <p class="manifest-subtext">Join builders creating the next wave of AI-powered products</p>
         </div>
     </section>
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="container">
+        <div class="footer-content">
             <div class="footer-top">
-                <div class="footer-section">
+                <div class="footer-col">
                     <h4>Claude Haiku 4.5</h4>
-                    <p>Advanced AI assistant by Anthropic</p>
+                    <p>By Anthropic</p>
                 </div>
-                <div class="footer-section">
-                    <h4>Product</h4>
+                <div class="footer-col">
+                    <h4>Docs</h4>
                     <ul>
-                        <li><a href="#">Features</a></li>
-                        <li><a href="#">Pricing</a></li>
-                        <li><a href="#">API Docs</a></li>
+                        <li><a href="#">API Reference</a></li>
+                        <li><a href="#">Guides</a></li>
+                        <li><a href="#">Examples</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Research</a></li>
                         <li><a href="#">Status</a></li>
                     </ul>
                 </div>
-                <div class="footer-section">
+                <div class="footer-col">
                     <h4>Company</h4>
                     <ul>
                         <li><a href="#">About</a></li>
-                        <li><a href="#">Blog</a></li>
                         <li><a href="#">Careers</a></li>
                         <li><a href="#">Contact</a></li>
                     </ul>
                 </div>
-                <div class="footer-section">
-                    <h4>Legal</h4>
-                    <ul>
-                        <li><a href="#">Privacy</a></li>
-                        <li><a href="#">Terms</a></li>
-                        <li><a href="#">Security</a></li>
-                    </ul>
-                </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 Anthropic. All rights reserved.</p>
+                <p>&copy; 2025 Anthropic. The future of intelligence.</p>
             </div>
         </div>
     </footer>
